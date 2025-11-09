@@ -1,0 +1,13 @@
+prefix=D:/DB/Projects/UPI Transactions analysis/UPI/Library
+exec_prefix=D:/DB/Projects/UPI Transactions analysis/UPI/Library
+libdir=D:/DB/Projects/UPI Transactions analysis/UPI/Library/lib
+sharedlibdir=D:/DB/Projects/UPI Transactions analysis/UPI/Library/lib
+includedir=D:/DB/Projects/UPI Transactions analysis/UPI/Library/include
+
+Name: zlib
+Description: zlib compression library
+Version: 1.3.1
+
+Requires:
+Libs: -L${libdir} -L${sharedlibdir} -lz
+Cflags: -I${includedir}
